@@ -2,11 +2,11 @@
 
 Замените `[[...]]` своими ссылками. Снимки загрузите в `screenshots/`.
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Репозиторий: https://github.com/UltraTapok228/Upravlenie-Programnimy-proektami
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ]]
+Проект: https://b24-f3pfu5.bitrix24.ru/workgroups/group/4/
 
-Задача: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРОВЕРКАХ]]
+Задача: https://b24-f3pfu5.bitrix24.ru/workgroups/group/4/tasks/task/view/8/
 
 ## Скриншоты
 
